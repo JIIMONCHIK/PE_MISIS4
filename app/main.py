@@ -289,7 +289,6 @@ async def demonstrate_chain_flexibility():
     print("\n5. Восстанавливаем исходную цепь:")
     processor.remove_handler(DebugHandler)  # Если еще остался
     # Пересоздаем процессор для простоты
-    global processor
     processor = RequestProcessor()
     demo_results.append({"step": "Цепь восстановлена", "chain": processor.get_handler_info().copy()})
     print(f"   Восстановленная цепь: {' -> '.join(processor.get_handler_info())}")
